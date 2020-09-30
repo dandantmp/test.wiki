@@ -1,9 +1,7 @@
-## page1 test
+# XXXX Wiki
 
+## Resources
 
-XXXXXXXXXXXXXXXXXX  
-XXXXXXXXXXXXXXXXXX  
-XXXXXXXXXXXXXXXXXX  
-XXXXXXXXXXXXXXXXXX  
-[subpage](https://github.com/dandantmp/test/wiki/subpage)  
+* [Documentation]()
+* [Notice]
 
