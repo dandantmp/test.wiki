@@ -1,5 +1,7 @@
 * [[Home]]
+  
+  * [Documentation]()
 
-  * [[Announcement]]
+  * [[Notice]]
 
     * [[XX/XX/01]]
