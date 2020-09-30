@@ -3,5 +3,5 @@
 ## Resources
 
 * [Documentation]()
-* [[Notice]]
+* [[Notification]]
 
