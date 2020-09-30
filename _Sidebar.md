@@ -1,3 +1,5 @@
 * [[Home]]
- * [[Announcement]]  
+
+ * [[Announcement]]
+  
   * [[XX/XX/01]]  
