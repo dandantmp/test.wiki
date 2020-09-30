@@ -2,6 +2,6 @@
   
   * [Documentation]()
 
-  * [[Notice]]
+  * [[Notification]]
 
     * [[XX/XX/01]]
